@@ -1,7 +1,7 @@
 ## Hi there 👋
 
-This repository contains several lightweight plugins for Apache Jena and its *Fuseki* Semantic Web server.
-The individual plugin repositories contain downloads of self-contained Fuseki plugin JARs that can be simply dropped into a Fuseki server's `<fuseki-root>/run/extra` folder such that Fuseki will load them on the next server start. 
+This repository contains several lightweight libraries and plugins for Apache Jena. Some plugins extend Jena's *ARQ* engine while others enhance Jena's *Fuseki* Semantic Web server.
+Where applicable, the repositories contain downloads of self-contained Fuseki plugin JARs that can be simply dropped into a Fuseki server's `<fuseki-root>/run/extra` folder such that Fuseki will load them on the next server start. 
 
 * The plugins have minimal non-Jena dependencies. All non-Jena dependencies have been shaded in order to avoid conflicts with other plugins.
 * The plugins rely on the public extension APIs of Jena 6+. As long as those APIs don't break the plugins will work against newer versions of Jena.
